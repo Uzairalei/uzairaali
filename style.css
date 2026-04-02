@@ -1,0 +1,148 @@
+/* Add these styles at the end of your existing CSS */
+
+/* Popup styles */
+.leaflet-popup-content {
+    background: #0f1322;
+    color: #88ffcc;
+    border: 1px solid #00ffaa;
+    border-radius: 8px;
+    padding: 12px;
+    min-width: 200px;
+}
+
+.leaflet-popup-content-wrapper {
+    background: #0f1322;
+    border-radius: 8px;
+}
+
+.leaflet-popup-tip {
+    background: #0f1322;
+    border-top: 1px solid #00ffaa;
+    border-left: 1px solid #00ffaa;
+}
+
+/* Country signal indicators */
+.country-signal {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.country-signal.long {
+    background: rgba(0,255,170,0.2);
+    color: #00ffaa;
+    border-left: 2px solid #00ffaa;
+}
+
+.country-signal.short {
+    background: rgba(255,68,68,0.2);
+    color: #ff4444;
+    border-left: 2px solid #ff4444;
+}
+
+.country-signal.neutral {
+    background: rgba(255,170,0,0.2);
+    color: #ffaa00;
+    border-left: 2px solid #ffaa00;
+}
+
+/* Coin list in popup */
+.coin-list {
+    margin-top: 10px;
+    font-size: 11px;
+}
+
+.coin-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 3px 0;
+    border-bottom: 1px solid #2a2f4a;
+}
+
+.coin-symbol {
+    font-weight: bold;
+}
+
+.coin-signal-long {
+    color: #00ffaa;
+}
+
+.coin-signal-short {
+    color: #ff4444;
+}
+
+.coin-signal-neutral {
+    color: #ffaa00;
+}
+
+/* Tooltip for map markers */
+.map-marker-tooltip {
+    background: #0a0e27;
+    border: 1px solid #00ffaa;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 11px;
+}
+
+/* Country influence panel */
+.country-panel {
+    background: #0f1322;
+    border: 1px solid #2a2f4a;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.country-panel h3 {
+    color: #00ffaa;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.country-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.country-card {
+    background: #0a0e27;
+    border-radius: 6px;
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border-left: 3px solid #2a2f4a;
+}
+
+.country-card:hover {
+    transform: translateX(5px);
+    border-left-color: #00ffaa;
+}
+
+.country-card.long {
+    border-left-color: #00ffaa;
+}
+
+.country-card.short {
+    border-left-color: #ff4444;
+}
+
+.country-name {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.country-signal-badge {
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.country-coins {
+    font-size: 10px;
+    color: #5a6e8a;
+    margin-top: 5px;
+}
